@@ -190,6 +190,18 @@ class java::params {
               'alternative_path' => "/usr/lib/jvm/oracle-java8-jdk-${::architecture}/jre/bin/java",
               'java_home'        => "/usr/lib/jvm/oracle-java8-jdk-${::architecture}/jre/",
             },
+            'openjdk-11-jre' => {
+              'package'          => 'openjdk-11-jre',
+              'alternative'      => "openjdk-11-jre-${::architecture}",
+              'alternative_path' => "/usr/lib/jvm/java-11-openjdk-${::architecture}/bin/java",
+              'java_home'        => "/usr/lib/jvm/java-11-openjdk-${::architecture}/",
+            },
+            'openjdk-11-jdk' => {
+              'package'          => 'openjdk-11-jdk',
+              'alternative'      => "openjdk-11-jdk-${::architecture}",
+              'alternative_path' => "/usr/lib/jvm/java-11-openjdk-${::architecture}/bin/java",
+              'java_home'        => "/usr/lib/jvm/java-11-openjdk-${::architecture}/",
+            },
           }
         }
         default: { fail("unsupported release ${::lsbdistcodename}") }
