@@ -164,7 +164,7 @@ class java::params {
             },
           }
         }
-        'vivid', 'wily', 'xenial', 'bionic', 'focal': {
+        'vivid', 'wily', 'xenial', 'bionic', 'focal', 'jammy': {
           $java =  {
             'jdk' => {
               'package'          => 'openjdk-8-jdk',
